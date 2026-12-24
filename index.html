@@ -1,0 +1,18 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Çatışma</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<main id="menu" class="panel">
+<h1>Çatışma</h1>
+<label>Adın <input id="name" maxlength="14"></label>
+<div>Silahın<div id="guns" class="row"></div></div>
+<div id="join"><button id="create" class="go">Oda kur</button><div class="row"><input id="code" maxlength="5" placeholder="Oda kodu"><button id="enter">Odaya katıl</button></div></div>
+<section id="lobby" hidden>
+<p>Oda kodu <b id="room"></b> <button id="copy">Davet linkini kopyala</button></p>
+<ul id="list"></ul>
+<div id="host"><div id="maps" class="row"></div><label><input type="checkbox" id="bots" checked> 3 bot ekle</label><button id="start" class="go">Maçı başlat</button></div>
+<p id="wait">Kurucunun başlatması bekleniyor.</p>
+</section>
+<p id="msg" role="status"></p>
+<small>WASD hareket · sol tık ateş · R şarjör · 1–4 silah (yeniden doğunca) · M ses</small>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="game.js"></script></body></html>
