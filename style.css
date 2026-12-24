@@ -15,3 +15,5 @@ button.on{background:#ffb238;color:#171d22;border-color:#ffb238;font-weight:700}
 #room{font-size:24px;letter-spacing:4px;color:#ffb238;user-select:all}
 ul{list-style:none;padding:0}li{padding:4px 0;border-bottom:1px solid #384650}
 small{color:#93a5ae}#msg{color:#ff8b7a}#msg:empty{display:none}
+#browser,#roomlist{display:grid;gap:8px}.room{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#12181c;padding:10px;white-space:pre-line}
+#menubtn{position:fixed;left:50%;top:44px;translate:-50%}button:disabled{opacity:.5}

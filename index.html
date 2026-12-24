@@ -4,15 +4,19 @@
 <h1>Çatışma</h1>
 <label>Adın <input id="name" maxlength="14"></label>
 <div>Silahın<div id="guns" class="row"></div></div>
-<div id="join"><button id="create" class="go">Oda kur</button><div class="row"><input id="code" maxlength="5" placeholder="Oda kodu"><button id="enter">Odaya katıl</button></div></div>
+<div id="join"><button id="invite" class="go" hidden></button><button id="create" class="go">Oda kur</button><button id="rooms">Odalar</button>
+<div id="browser" hidden><div id="roomlist"></div><button id="refresh">Yenile</button></div></div>
 <section id="lobby" hidden>
-<p>Oda kodu <b id="room"></b> <button id="copy">Davet linkini kopyala</button></p>
+<p>Oda <b id="room"></b> <button id="copy">Davet linkini kopyala</button></p>
 <ul id="list"></ul>
 <div id="host"><div id="maps" class="row"></div><label><input type="checkbox" id="bots" checked> 3 bot ekle</label><button id="start" class="go">Maçı başlat</button></div>
 <p id="wait">Kurucunun başlatması bekleniyor.</p>
+<button id="home">Ana menü</button>
 </section>
 <p id="msg" role="status"></p>
-<small>WASD hareket · sol tık ateş · R şarjör · 1–4 silah (yeniden doğunca) · M ses</small>
+<small>WASD hareket · sol tık ateş · R şarjör · Shift koş · Esc menü · 1–5 silah (yeniden doğunca) · M ses</small>
 </main>
+<button id="menubtn" hidden>Menü (Esc)</button>
+<div id="pause" class="panel" hidden><button id="resume" class="go">Oyuna dön</button><button id="quit">Ana menüye dön</button><small>Kurucu sensen ayrılınca oda kapanır.</small></div>
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script src="game.js"></script></body></html>
